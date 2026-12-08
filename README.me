@@ -1,0 +1,68 @@
+# Indian → PG-abroad LinkedIn filter
+
+Pipeline: `linkedin_urls.json` → Playwright Chromium (no login) → Education section →
+Gemini 2.5 Flash → filters → `indian_students_urls.json`.
+
+## Setup
+
+```bash
+cd scripts/pipeline
+python -m pip install -r requirements.txt
+python -m playwright install chromium
+
+export LOVABLE_API_KEY=...   # preferred, routes google/gemini-2.5-flash
+# or: export GEMINI_API_KEY=...   # direct Google AI Studio key
+```
+
+## Run
+
+```bash
+python filter_pg_students.py \
+  --urls   ../../data/linkedin_urls.json \
+  --indian ../../data/clean_indian_universities.json \
+  --out    ../../data/indian_students_urls.json \
+  --report ../../data/run_report.json \
+  --delay 4
+```
+
+Flags: `--delay` (seconds between profiles), `--timeout` (ms), `--headed` (watch the
+browser), `--report` (per-profile debug JSON with the reason each URL was kept/dropped).
+
+## Input formats
+
+Both input files accept either a plain string array or an array of objects
+(`{"url": ...}` / `{"name": ...}`), and also a `{"data": [...]}` wrapper.
+
+`clean_indian_universities.json`:
+
+```json
+["Indian Institute of Technology Bombay", "University of Delhi", "..."]
+```
+
+## Filters (all must pass)
+
+1. UG institution matches `clean_indian_universities.json` (normalised + token-overlap match)
+2. PG institution is **not** Indian
+3. `2024 <= PG completion year <= 2028`
+
+Skipped without being written: private/auth-walled profiles, HTTP 404/403/429/999,
+missing Education section, unidentifiable UG or PG, missing/out-of-range PG year.
+
+## Output
+
+`indian_students_urls.json`, written incrementally so a crash keeps progress:
+
+```json
+[
+  { "id": 1, "url": "https://www.linkedin.com/in/..." }
+]
+```
+
+## Reality check on "no LinkedIn login"
+
+Logged-out LinkedIn serves a public guest profile for some URLs and an auth wall for
+the rest — the wall rate is high and rises with volume from one IP. The scraper handles
+all three public layouts (full section, guest `section.education`, and JSON-LD
+`alumniOf`) and marks anything else as `skipped`, so the output stays clean. To lift
+the hit rate without logging in, put residential/rotating proxies behind
+`chromium.launch(proxy=...)` and keep `--delay` at 4s or higher.

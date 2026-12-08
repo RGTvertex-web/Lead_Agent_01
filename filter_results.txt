@@ -1,0 +1,1477 @@
+================================================================================
+PROFILE 1
+URL: https://www.linkedin.com/in/manvi-mishra-3b6326343/
+================================================================================
+
+DECISION:
+REJECT
+
+NAME:
+Manvi Mishra
+
+UG_DEGREE: B.Tech (Computer Science and Engineering)
+
+UG_INSTITUTION: Banasthali Vidyapith
+
+UG_COUNTRY: India
+
+PG_DEGREE: Not Found
+
+PG_INSTITUTION: Not Found
+
+PG_COUNTRY: Unknown
+
+UG_EVIDENCE: The profile headline states "B Tech CSE’28" and the About section mentions "second year student at Banasthali Vidyapith" which is located in Rajasthan, India.
+
+PG_EVIDENCE: No postgraduate degree or institution is mentioned in the profile.
+
+REASON:
+The profile owner is currently an undergraduate student (class of 2028) in India and does not have any postgraduate education.
+
+CONFIDENCE:
+HIGH
+
+
+================================================================================
+PROFILE 2
+URL: https://www.linkedin.com/in/ritesh-pandey-aa7a82129/
+================================================================================
+
+DECISION:
+REJECT
+
+NAME:
+Ritesh Pandey
+
+UG_DEGREE: Not Found
+
+UG_INSTITUTION: Not Found
+
+UG_COUNTRY: Unknown
+
+PG_DEGREE: Not Found
+
+PG_INSTITUTION: Not Found
+
+PG_COUNTRY: Unknown
+
+UG_EVIDENCE: None
+
+PG_EVIDENCE: None
+
+REASON:
+The profile does not provide details of any undergraduate or postgraduate degrees. Welingkar Institute of Management is listed in his profile metadata, but no specific degree or graduation details are provided, and there is no evidence of any foreign postgraduate education.
+
+CONFIDENCE:
+HIGH
+
+
+================================================================================
+PROFILE 3
+URL: https://www.linkedin.com/in/anushwar
+================================================================================
+
+DECISION:
+REJECT
+
+NAME:
+Anushwar Sharma
+
+UG_DEGREE: Not Found
+
+UG_INSTITUTION: Not Found
+
+UG_COUNTRY: Unknown
+
+PG_DEGREE: Master's in Computer Engineering
+
+PG_INSTITUTION: Arizona State University
+
+PG_COUNTRY: USA
+
+UG_EVIDENCE: None
+
+PG_EVIDENCE: "I graduated with my Master’s in Computer Engineering from Arizona State University." in the About section.
+
+REASON:
+No undergraduate education is mentioned in the profile, so the requirement of having an undergraduate degree from India cannot be verified.
+
+CONFIDENCE:
+HIGH
+
+
+================================================================================
+PROFILE 1
+URL: https://www.linkedin.com/in/manvi-mishra-3b6326343/
+================================================================================
+
+STEP 1 — IDENTIFY THE PROFILE OWNER
+Name: Manvi Mishra
+
+STEP 2 — FIND THE PERSON'S EDUCATION
+- Bachelor of Technology - BTech, Computer Science, Banasthali Vidyapith (2024 – 2028)
+- HighSchool, Little Flower School, Gorakhpur
+
+STEP 3 — IDENTIFY UNDERGRADUATE EDUCATION
+UG_DEGREE: Bachelor of Technology (BTech)
+UG_INSTITUTION: Banasthali Vidyapith
+UG_LOCATION: Rajasthan, India
+UG_COUNTRY: India
+UG_EVIDENCE: Listed in the Education section from 2024 to 2028.
+
+STEP 4 — IDENTIFY POSTGRADUATE EDUCATION
+PG_DEGREE: Not Found
+PG_INSTITUTION: Not Found
+PG_LOCATION: Not Found
+PG_COUNTRY: Not Found
+PG_EVIDENCE: No postgraduate education is listed in the profile.
+PG_START_YEAR: Unknown
+PG_END_YEAR: Unknown
+
+STEP 5 — DISTINGUISH THE PERSON'S EDUCATION FROM OTHER UNIVERSITIES
+No other universities mentioned.
+
+STEP 6 — DETERMINE THE FINAL RESULT
+UG is from India, but no PG education (from outside India or otherwise) is found in the profile.
+
+DECISION: REJECT
+
+
+================================================================================
+PROFILE 2
+URL: https://www.linkedin.com/in/ritesh-pandey-aa7a82129/
+================================================================================
+
+STEP 1 — IDENTIFY THE PROFILE OWNER
+The profile owner is Ritesh Pandey.
+
+STEP 2 — FIND THE PERSON'S EDUCATION
+* Bachelor of Science - BS, Information Technology from University of Mumbai (Jun 2009 – May 2012)
+* Postgraduate Degree, Marketing/Marketing Management, General from Welingkar Institute of Management (Jul 2015 – May 2017)
+
+STEP 3 — IDENTIFY UNDERGRADUATE EDUCATION
+* UG_DEGREE: Bachelor of Science - BS, Information Technology
+* UG_INSTITUTION: University of Mumbai
+* UG_LOCATION: Mumbai, Maharashtra
+* UG_COUNTRY: India
+* UG_EVIDENCE: The profile explicitly lists a Bachelor of Science degree from the University of Mumbai, which is a recognized Indian university.
+
+STEP 4 — IDENTIFY POSTGRADUATE EDUCATION
+* PG_DEGREE: Postgraduate Degree, Marketing/Marketing Management, General
+* PG_INSTITUTION: Welingkar Institute of Management
+* PG_LOCATION: Mumbai/Bengaluru
+* PG_COUNTRY: India
+* PG_EVIDENCE: The profile lists a Postgraduate Degree from Welingkar Institute of Management, which is located in India. 
+* PG_START_YEAR: 2015
+* PG_END_YEAR: 2017
+
+STEP 5 — DISTINGUISH THE PERSON'S EDUCATION FROM OTHER UNIVERSITIES
+No other universities are mentioned in the profile.
+
+STEP 6 — DETERMINE THE FINAL RESULT
+* UG is from India (University of Mumbai).
+* PG is from India (Welingkar Institute of Management), not outside India.
+* PG dates (2015 - 2017) do not overlap with the 2024 - present (2026) period.
+
+Since the PG is not from outside India and does not overlap with the 2024-present period, the profile does not meet the target criteria.
+
+DECISION: REJECT
+
+
+================================================================================
+PROFILE 3
+URL: https://www.linkedin.com/in/anushwar/
+================================================================================
+
+STEP 1 — IDENTIFY THE PROFILE OWNER
+The profile owner is Anushwar (based on the LinkedIn URL profile handle).
+
+STEP 2 — FIND THE PERSON'S EDUCATION
+* **Arizona State University**: Master of Science - MS, Computer Engineering (Computer Systems)
+* **Visvesvaraya Technological University**: Bachelor of Engineering - BE, Computer Science
+
+STEP 3 — IDENTIFY UNDERGRADUATE EDUCATION
+* **UG_DEGREE**: Bachelor of Engineering - BE, Computer Science
+* **UG_INSTITUTION**: Visvesvaraya Technological University
+* **UG_LOCATION**: Karnataka, India
+* **UG_COUNTRY**: India
+* **UG_EVIDENCE**: Visvesvaraya Technological University is a well-known public state university in Karnataka, India.
+
+STEP 4 — IDENTIFY POSTGRADUATE EDUCATION
+* **PG_DEGREE**: Master of Science - MS, Computer Engineering (Computer Systems)
+* **PG_INSTITUTION**: Arizona State University
+* **PG_LOCATION**: Tempe, Arizona
+* **PG_COUNTRY**: USA (Outside India)
+* **PG_EVIDENCE**: Master of Science degree from Arizona State University, which is in the United States.
+* **PG_START_YEAR**: Unknown
+* **PG_END_YEAR**: Unknown
+
+STEP 5 — DISTINGUISH THE PERSON'S EDUCATION FROM OTHER UNIVERSITIES
+The listed universities clearly belong to the profile owner.
+
+STEP 6 — DETERMINE THE FINAL RESULT
+The undergraduate education is from India and the postgraduate education is from outside India. However, there are no dates or years provided in the profile text for the postgraduate degree. Because the PG dates are unknown and it is not possible to confirm whether the PG education overlaps with the 2024-present period, the profile must be rejected.
+
+DECISION: REJECT
+
+
+================================================================================
+PROFILE 4
+URL: https://www.linkedin.com/in/nikhileshgunnam/
+================================================================================
+
+**STEP 1 — IDENTIFY THE PROFILE OWNER**
+
+The profile owner is **Nikhilesh Gunnam**.
+
+---
+
+**STEP 2 — FIND THE PERSON'S EDUCATION**
+
+The education details found in the profile are:
+* **Vellore Institute of Technology**: Bachelor of Technology - BTech, Computer Science (2019 – 2023)
+* **Syracuse University College of Engineering and Computer Science**: Master of Science - MS (Sep 2023 – May 2025)
+
+---
+
+**STEP 3 — IDENTIFY UNDERGRADUATE EDUCATION**
+
+* **UG_DEGREE**: Bachelor of Technology - BTech, Computer Science
+* **UG_INSTITUTION**: Vellore Institute of Technology
+* **UG_LOCATION**: Vellore, Tamil Nadu
+* **UG_COUNTRY**: India
+* **UG_EVIDENCE**: The profile shows a "Bachelor of Technology - BTech" degree from Vellore Institute of Technology, a recognized university in India, from 2019 to 2023.
+
+---
+
+**STEP 4 — IDENTIFY POSTGRADUATE EDUCATION**
+
+* **PG_DEGREE**: Master of Science - MS
+* **PG_INSTITUTION**: Syracuse University College of Engineering and Computer Science
+* **PG_LOCATION**: Syracuse, New York
+* **PG_COUNTRY**: United States (Outside India)
+* **PG_EVIDENCE**: The profile shows a "Master of Science - MS" degree from Syracuse University from September 2023 to May 2025.
+* **PG_START_YEAR**: 2023
+* **PG_END_YEAR**: 2025
+
+---
+
+**STEP 5 — DISTINGUISH THE PERSON'S EDUCATION FROM OTHER UNIVERSITIES**
+
+Only the education institutions directly listed under the profile owner's Education section (Vellore Institute of Technology and Syracuse University) were considered.
+
+---
+
+**STEP 6 — DETERMINE THE FINAL RESULT**
+
+* **UG from India**: Yes (Vellore Institute of Technology)
+* **PG from Outside India**: Yes (Syracuse University, USA)
+* **PG Overlaps 2024-present**: Yes, the postgraduate program ran from September 2023 to May 2025, which overlaps with the 2024-present period.
+
+All conditions for the target profile are satisfied.
+
+DECISION: KEEP
+
+
+================================================================================
+PROFILE 1
+URL: https://www.linkedin.com/in/manvi-mishra-3b6326343/
+================================================================================
+
+STEP 1 — IDENTIFY THE PROFILE OWNER
+The profile owner is Manvi Mishra.
+
+STEP 2 — FIND THE PERSON'S EDUCATION
+* BTech, Computer Science from Banasthali Vidyapith (2024 – 2028).
+
+STEP 3 — IDENTIFY UNDERGRADUATE EDUCATION
+* UG_DEGREE: Bachelor of Technology - BTech, Computer Science
+* UG_INSTITUTION: Banasthali Vidyapith
+* UG_LOCATION: India
+* UG_COUNTRY: India
+* UG_EVIDENCE: Listed under Education section: "Banasthali Vidyapith, Bachelor of Technology - BTech, Computer Science, 2024 – 2028".
+
+STEP 4 — IDENTIFY POSTGRADUATE EDUCATION
+* PG_DEGREE: Not Found
+* PG_INSTITUTION: Not Found
+* PG_LOCATION: Not Found
+* PG_COUNTRY: Not Found
+* PG_EVIDENCE: No postgraduate education is mentioned in the profile.
+
+STEP 5 — DISTINGUISH THE PERSON'S EDUCATION FROM OTHER UNIVERSITIES
+No other universities are mentioned in the raw text.
+
+STEP 6 — DETERMINE THE FINAL RESULT
+The profile owner's undergraduate education is from India, but there is no postgraduate education listed in the profile.
+
+DECISION: REJECT
+
+
+================================================================================
+PROFILE 2
+URL: https://www.linkedin.com/in/ritesh-pandey-aa7a82129/
+================================================================================
+
+FILTER ERROR
+
+
+
+================================================================================
+PROFILE 3
+URL: https://www.linkedin.com/in/anushwar/
+================================================================================
+
+STEP 1 — IDENTIFY THE PROFILE OWNER
+The profile owner is Anushwar.
+
+STEP 2 — FIND THE PERSON'S EDUCATION
+- Arizona State University: Master of Science - MS, Computer Engineering (Computer Systems)
+- Visvesvaraya Technological University: Bachelor of Engineering - BE, Computer Science
+
+STEP 3 — IDENTIFY UNDERGRADUATE EDUCATION
+- UG_DEGREE: Bachelor of Engineering - BE, Computer Science
+- UG_INSTITUTION: Visvesvaraya Technological University
+- UG_LOCATION: Karnataka, India
+- UG_COUNTRY: India
+- UG_EVIDENCE: Visvesvaraya Technological University is a prominent public state university located in Karnataka, India.
+
+STEP 4 — IDENTIFY POSTGRADUATE EDUCATION
+- PG_DEGREE: Master of Science - MS, Computer Engineering (Computer Systems)
+- PG_INSTITUTION: Arizona State University
+- PG_LOCATION: Tempe, Arizona, USA
+- PG_COUNTRY: USA (Outside India)
+- PG_START_YEAR: Unknown
+- PG_END_YEAR: Unknown
+- PG_EVIDENCE: Arizona State University is located in the United States. No dates are provided in the raw profile text for this education.
+
+STEP 5 — DISTINGUISH THE PERSON'S EDUCATION FROM OTHER UNIVERSITIES
+Only the profile owner's own education is listed.
+
+STEP 6 — DETERMINE THE FINAL RESULT
+The profile owner has an undergraduate degree from India and a postgraduate degree from outside India. However, there are no start or end years listed for the postgraduate degree. As the PG dates cannot be established to overlap with the 2024–present period, the profile must be rejected.
+
+DECISION: REJECT
+
+
+================================================================================
+PROFILE 4
+URL: https://www.linkedin.com/in/nikhileshgunnam/
+================================================================================
+
+**STEP 1 — IDENTIFY THE PROFILE OWNER**
+The profile owner is Nikhilesh Gunnam.
+
+**STEP 2 — FIND THE PERSON'S EDUCATION**
+The education history belongs clearly to the profile owner:
+* **Master of Science - MS**, Syracuse University College of Engineering and Computer Science (Sep 2023 – May 2025)
+* **Bachelor of Technology - BTech, Computer Science**, Vellore Institute of Technology (2019 – 2023)
+
+**STEP 3 — IDENTIFY UNDERGRADUATE EDUCATION**
+* **UG_DEGREE:** Bachelor of Technology - BTech, Computer Science
+* **UG_INSTITUTION:** Vellore Institute of Technology
+* **UG_LOCATION:** Vellore, Tamil Nadu
+* **UG_COUNTRY:** India
+* **UG_EVIDENCE:** "Vellore Institute of Technology" is a highly recognized educational institution in India.
+* **UG in India?** Yes
+
+**STEP 4 — IDENTIFY POSTGRADUATE EDUCATION**
+* **PG_DEGREE:** Master of Science - MS
+* **PG_INSTITUTION:** Syracuse University College of Engineering and Computer Science
+* **PG_LOCATION:** Syracuse, NY
+* **PG_COUNTRY:** United States
+* **PG_EVIDENCE:** Syracuse University is a prominent private research university located in the USA.
+* **PG_START_YEAR:** 2023 (Sep 2023)
+* **PG_END_YEAR:** 2025 (May 2025)
+* **PG outside India?** Yes
+
+**STEP 5 — DISTINGUISH THE PERSON'S EDUCATION FROM OTHER UNIVERSITIES**
+No other universities are mentioned in the profile text.
+
+**STEP 6 — DETERMINE THE FINAL RESULT**
+* UG is from India (Vellore Institute of Technology).
+* PG is from outside India (Syracuse University, USA).
+* PG program duration is Sep 2023 – May 2025, which overlaps with the 2024–present period.
+
+All criteria are successfully met.
+
+DECISION: KEEP
+
+
+================================================================================
+PROFILE 1
+URL: https://www.linkedin.com/in/manvi-mishra-3b6326343/
+================================================================================
+
+DECISION: REJECT
+
+
+================================================================================
+PROFILE 2
+URL: https://www.linkedin.com/in/ritesh-pandey-aa7a82129/
+================================================================================
+
+STEP 1 — IDENTIFY THE PROFILE OWNER
+The profile owner is Ritesh Pandey.
+
+STEP 2 — FIND THE PERSON'S EDUCATION
+The profile lists the following education:
+- Welingkar Institute of Management: Postgraduate Degree, Marketing/Marketing Management, General (Jul 2015 – May 2017)
+- University of Mumbai: Bachelor of Science - BS, Information Technology (Jun 2009 – May 2012)
+
+STEP 3 — IDENTIFY UNDERGRADUATE EDUCATION
+- UG_DEGREE: Bachelor of Science - BS, Information Technology
+- UG_INSTITUTION: University of Mumbai
+- UG_LOCATION: Mumbai, India
+- UG_COUNTRY: India
+- UG_EVIDENCE: University of Mumbai is a well-known public state university located in Mumbai, India.
+
+STEP 4 — IDENTIFY POSTGRADUATE EDUCATION
+- PG_DEGREE: Postgraduate Degree, Marketing/Marketing Management, General
+- PG_INSTITUTION: Welingkar Institute of Management (Prin. L. N. Welingkar Institute of Management Development & Research)
+- PG_LOCATION: Mumbai / Bengaluru, India
+- PG_COUNTRY: India
+- PG_EVIDENCE: Welingkar Institute of Management is a business school located in India.
+- PG_START_YEAR: 2015
+- PG_END_YEAR: 2017
+
+STEP 5 — DISTINGUISH THE PERSON'S EDUCATION FROM OTHER UNIVERSITIES
+No other universities are mentioned in the profile.
+
+STEP 6 — DETERMINE THE FINAL RESULT
+- UG is from INDIA (Yes)
+- PG is from OUTSIDE India (No, Welingkar Institute of Management is located in India)
+- PG overlaps with 2024-present (No, 2015 - 2017)
+
+Since the PG education is not from outside India and does not overlap with 2024-present, the profile must be rejected.
+
+DECISION: REJECT
+
+
+================================================================================
+PROFILE 3
+URL: https://www.linkedin.com/in/anushwar/
+================================================================================
+
+STEP 1 — IDENTIFY THE PROFILE OWNER
+The profile owner is Anushwar (based on the LinkedIn URL: https://www.linkedin.com/in/anushwar/).
+
+STEP 2 — FIND THE PERSON'S EDUCATION
+* Bachelor of Engineering - BE, Computer Science from Visvesvaraya Technological University
+* Master of Science - MS, Computer Engineering (Computer Systems) from Arizona State University
+
+STEP 3 — IDENTIFY UNDERGRADUATE EDUCATION
+* UG_DEGREE: Bachelor of Engineering - BE, Computer Science
+* UG_INSTITUTION: Visvesvaraya Technological University
+* UG_LOCATION: Karnataka, India
+* UG_COUNTRY: India
+* UG_EVIDENCE: Visvesvaraya Technological University is a prominent public state university located in Karnataka, India.
+
+STEP 4 — IDENTIFY POSTGRADUATE EDUCATION
+* PG_DEGREE: Master of Science - MS, Computer Engineering (Computer Systems)
+* PG_INSTITUTION: Arizona State University
+* PG_LOCATION: Tempe, Arizona
+* PG_COUNTRY: USA (Outside India)
+* PG_EVIDENCE: Arizona State University is a recognized university in the United States.
+* PG_START_YEAR: Unknown (No dates are provided in the profile)
+* PG_END_YEAR: Unknown (No dates are provided in the profile)
+
+STEP 5 — DISTINGUISH THE PERSON'S EDUCATION FROM OTHER UNIVERSITIES
+The listed universities clearly belong to the profile owner.
+
+STEP 6 — DETERMINE THE FINAL RESULT
+The undergraduate education is in India, and the postgraduate education is outside India. However, there are no start or end dates provided for the postgraduate degree at Arizona State University. Because the PG dates are unknown and it is impossible to verify whether the education overlaps with the 2024–present (2026) period, the profile must be rejected under the "UG India + PG Foreign + PG dates unknown/unclear = REJECT" rule.
+
+DECISION: REJECT
+
+
+================================================================================
+PROFILE 4
+URL: https://www.linkedin.com/in/nikhileshgunnam/
+================================================================================
+
+STEP 1 — IDENTIFY THE PROFILE OWNER
+Name: Nikhilesh Gunnam
+
+STEP 2 — FIND THE PERSON'S EDUCATION
+The profile lists two degrees under the education section:
+1. Master of Science (MS) from Syracuse University College of Engineering and Computer Science.
+2. Bachelor of Technology (BTech) in Computer Science from Vellore Institute of Technology.
+
+STEP 3 — IDENTIFY UNDERGRADUATE EDUCATION
+* UG_DEGREE: Bachelor of Technology - BTech, Computer Science
+* UG_INSTITUTION: Vellore Institute of Technology
+* UG_LOCATION: Vellore, Tamil Nadu
+* UG_COUNTRY: India
+* UG_EVIDENCE: Vellore Institute of Technology (VIT) is a well-known higher education institution located in India.
+
+STEP 4 — IDENTIFY POSTGRADUATE EDUCATION
+* PG_DEGREE: Master of Science - MS
+* PG_INSTITUTION: Syracuse University College of Engineering and Computer Science
+* PG_LOCATION: Syracuse, New York
+* PG_COUNTRY: United States
+* PG_EVIDENCE: Syracuse University is a recognized university located in the USA.
+* PG_START_YEAR: 2023
+* PG_END_YEAR: 2025
+
+STEP 5 — DISTINGUISH THE PERSON'S EDUCATION FROM OTHER UNIVERSITIES
+The educational institutions listed are from the profile owner's main education section and directly represent their academic degrees.
+
+STEP 6 — DETERMINE THE FINAL RESULT
+1. UG is from India (Vellore Institute of Technology).
+2. PG is from outside India (Syracuse University, USA).
+3. The PG program duration is from September 2023 to May 2025, which overlaps with the 2024-present period.
+
+Since all conditions are satisfied, the profile is kept.
+
+DECISION: KEEP
+
+
+================================================================================
+PROFILE 1
+URL: https://www.linkedin.com/in/manvi-mishra-3b6326343/
+================================================================================
+
+FILTER ERROR
+
+
+
+================================================================================
+PROFILE 2
+URL: https://www.linkedin.com/in/ritesh-pandey-aa7a82129/
+================================================================================
+
+STEP 1 — IDENTIFY THE PROFILE OWNER
+Name: Ritesh Pandey
+
+STEP 2 — FIND THE PERSON'S EDUCATION
+- Postgraduate Degree in Marketing/Marketing Management, General from Welingkar Institute of Management (Jul 2015 – May 2017)
+- Bachelor of Science (BS) in Information Technology from University of Mumbai (Jun 2009 – May 2012)
+
+STEP 3 — IDENTIFY UNDERGRADUATE EDUCATION
+- UG_DEGREE: Bachelor of Science (BS)
+- UG_INSTITUTION: University of Mumbai
+- UG_LOCATION: Mumbai
+- UG_COUNTRY: India
+- UG_EVIDENCE: "University of Mumbai, Bachelor of Science - BS, Information Technology, Jun 2009 – May 2012"
+UG is from India.
+
+STEP 4 — IDENTIFY POSTGRADUATE EDUCATION
+- PG_DEGREE: Postgraduate Degree
+- PG_INSTITUTION: Welingkar Institute of Management (Prin. L. N. Welingkar Institute of Management Development & Research)
+- PG_LOCATION: India
+- PG_COUNTRY: India
+- PG_START_YEAR: 2015
+- PG_END_YEAR: 2017
+- PG_EVIDENCE: "Welingkar Institute of Management, Postgraduate Degree, Marketing/Marketing Management, General, Jul 2015 – May 2017"
+PG is from India, not outside India.
+
+STEP 5 — DISTINGUISH THE PERSON'S EDUCATION FROM OTHER UNIVERSITIES
+All education mentioned belongs to the profile owner.
+
+STEP 6 — DETERMINE THE FINAL RESULT
+The profile does not meet the criteria:
+- PG is not from outside India (Welingkar Institute of Management is located in India).
+- PG does not overlap with 2024–present (the PG program ended in 2017).
+
+DECISION: REJECT
+
+
+================================================================================
+PROFILE 3
+URL: https://www.linkedin.com/in/anushwar/
+================================================================================
+
+An analysis of the profile is provided below based on the requested steps:
+
+**STEP 1 — IDENTIFY THE PROFILE OWNER**
+* **Name:** Anushwar (derived from the profile URL)
+
+**STEP 2 — FIND THE PERSON'S EDUCATION**
+The profile lists two academic programs:
+1. Master of Science (MS) in Computer Engineering at Arizona State University.
+2. Bachelor of Engineering (BE) in Computer Science at Visvesvaraya Technological University.
+
+**STEP 3 — IDENTIFY UNDERGRADUATE EDUCATION**
+* **UG_DEGREE:** Bachelor of Engineering - BE, Computer Science
+* **UG_INSTITUTION:** Visvesvaraya Technological University
+* **UG_LOCATION:** Belagavi, Karnataka
+* **UG_COUNTRY:** India
+* **UG_EVIDENCE:** Visvesvaraya Technological University (VTU) is a prominent public state university located in Karnataka, India.
+
+**STEP 4 — IDENTIFY POSTGRADUATE EDUCATION**
+* **PG_DEGREE:** Master of Science - MS, Computer Engineering (Computer Systems)
+* **PG_INSTITUTION:** Arizona State University
+* **PG_LOCATION:** Tempe, Arizona
+* **PG_COUNTRY:** United States
+* **PG_EVIDENCE:** Arizona State University is a well-known public university located in the USA.
+* **PG_START_YEAR:** Unknown
+* **PG_END_YEAR:** Unknown
+
+**STEP 5 — DISTINGUISH THE PERSON'S EDUCATION FROM OTHER UNIVERSITIES**
+Only the profile owner's own academic history was evaluated. No other universities were listed in the raw text.
+
+**STEP 6 — DETERMINE THE FINAL RESULT**
+* **UG is from INDIA:** Yes (Visvesvaraya Technological University).
+* **PG is from OUTSIDE India:** Yes (Arizona State University).
+* **PG overlaps 2024-present:** No dates are provided in the profile for the postgraduate program. Thus, it is impossible to verify whether the PG education was active during the required 2024–present (2026) period.
+
+Because the PG dates are unknown, the profile must be rejected under the target criteria rules.
+
+DECISION: REJECT
+
+
+================================================================================
+PROFILE 4
+URL: https://www.linkedin.com/in/nikhileshgunnam/
+================================================================================
+
+STEP 1 — IDENTIFY THE PROFILE OWNER
+The profile owner is Nikhilesh Gunnam.
+
+STEP 2 — FIND THE PERSON'S EDUCATION
+The person's education history is listed directly in the profile:
+* Syracuse University College of Engineering and Computer Science: Master of Science - MS (Sep 2023 – May 2025)
+* Vellore Institute of Technology: Bachelor of Technology - BTech, Computer Science (2019 – 2023)
+
+STEP 3 — IDENTIFY UNDERGRADUATE EDUCATION
+* UG_DEGREE: Bachelor of Technology - BTech, Computer Science
+* UG_INSTITUTION: Vellore Institute of Technology
+* UG_LOCATION: Vellore, Tamil Nadu
+* UG_COUNTRY: India
+* UG_EVIDENCE: Vellore Institute of Technology (VIT) is a well-known and recognized university in India.
+* UG_START_YEAR: 2019
+* UG_END_YEAR: 2023
+
+STEP 4 — IDENTIFY POSTGRADUATE EDUCATION
+* PG_DEGREE: Master of Science - MS
+* PG_INSTITUTION: Syracuse University College of Engineering and Computer Science
+* PG_LOCATION: Syracuse, New York
+* PG_COUNTRY: USA
+* PG_EVIDENCE: Syracuse University is a private research university located in the United States (outside India).
+* PG_START_YEAR: 2023 (Sep 2023)
+* PG_END_YEAR: 2025 (May 2025)
+
+STEP 5 — DISTINGUISH THE PERSON'S EDUCATION FROM OTHER UNIVERSITIES
+No other universities or false academic programs were found or mixed up.
+
+STEP 6 — DETERMINE THE FINAL RESULT
+1. UG is from India: Yes (Vellore Institute of Technology, India)
+2. PG is from outside India: Yes (Syracuse University, USA)
+3. PG program overlaps with the period from 2024 to the present (2026): Yes (September 2023 – May 2025 overlaps with 2024 and 2025).
+
+All conditions are satisfied.
+
+DECISION: KEEP
+
+
+================================================================================
+PROFILE 1
+URL: https://www.linkedin.com/in/manvi-mishra-3b6326343/
+================================================================================
+
+STEP 1 — IDENTIFY THE PROFILE OWNER
+The profile owner is Manvi Mishra.
+
+STEP 2 — FIND THE PERSON'S EDUCATION
+* Bachelor of Technology - BTech, Computer Science from Banasthali Vidyapith (2024 - 2028)
+* HighSchool from Little Flower School, Gorakhpur
+
+STEP 3 — IDENTIFY UNDERGRADUATE EDUCATION
+* UG_DEGREE: Bachelor of Technology - BTech, Computer Science
+* UG_INSTITUTION: Banasthali Vidyapith
+* UG_LOCATION: Rajasthan
+* UG_COUNTRY: India
+* UG_EVIDENCE: Banasthali Vidyapith is a recognized Indian university.
+
+STEP 4 — IDENTIFY POSTGRADUATE EDUCATION
+* No postgraduate education is listed in the profile.
+* PG_DEGREE: Not Found
+* PG_INSTITUTION: Not Found
+* PG_LOCATION: Not Found
+* PG_COUNTRY: Not Found
+* PG_START_YEAR: Unknown
+* PG_END_YEAR: Unknown
+
+STEP 5 — DISTINGUISH THE PERSON'S EDUCATION FROM OTHER UNIVERSITIES
+No other universities are mentioned.
+
+STEP 6 — DETERMINE THE FINAL RESULT
+The profile owner has an undergraduate degree from India but does not have any postgraduate education listed.
+
+DECISION: REJECT
+
+
+================================================================================
+PROFILE 2
+URL: https://www.linkedin.com/in/ritesh-pandey-aa7a82129/
+================================================================================
+
+STEP 1 — IDENTIFY THE PROFILE OWNER
+Name: Ritesh Pandey
+
+STEP 2 — FIND THE PERSON'S EDUCATION
+- Bachelor of Science - BS in Information Technology from University of Mumbai (Jun 2009 – May 2012)
+- Postgraduate Degree in Marketing/Marketing Management from Welingkar Institute of Management (Jul 2015 – May 2017)
+
+STEP 3 — IDENTIFY UNDERGRADUATE EDUCATION
+- UG_DEGREE: Bachelor of Science - BS
+- UG_INSTITUTION: University of Mumbai
+- UG_LOCATION: Mumbai
+- UG_COUNTRY: India
+- UG_EVIDENCE: University of Mumbai is a well-known public state university located in Mumbai, India.
+
+STEP 4 — IDENTIFY POSTGRADUATE EDUCATION
+- PG_DEGREE: Postgraduate Degree, Marketing/Marketing Management, General
+- PG_INSTITUTION: Welingkar Institute of Management
+- PG_LOCATION: Mumbai/Bengaluru
+- PG_COUNTRY: India
+- PG_EVIDENCE: Welingkar Institute of Management (WeSchool) is an Indian business school.
+- PG_START_YEAR: 2015
+- PG_END_YEAR: 2017
+
+STEP 5 — DISTINGUISH THE PERSON'S EDUCATION FROM OTHER UNIVERSITIES
+All listed education belongs to the profile owner.
+
+STEP 6 — DETERMINE THE FINAL RESULT
+The postgraduate education is from India (Welingkar Institute of Management) and does not overlap with the required 2024–present period.
+
+DECISION: REJECT
+
+
+================================================================================
+PROFILE 3
+URL: https://www.linkedin.com/in/anushwar/
+================================================================================
+
+STEP 1 — IDENTIFY THE PROFILE OWNER
+Name: Anushwar (from profile URL)
+
+STEP 2 — FIND THE PERSON'S EDUCATION
+* Bachelor of Engineering (BE) in Computer Science from Visvesvaraya Technological University
+* Master of Science (MS) in Computer Engineering (Computer Systems) from Arizona State University
+
+STEP 3 — IDENTIFY UNDERGRADUATE EDUCATION
+* UG_DEGREE: Bachelor of Engineering - BE, Computer Science
+* UG_INSTITUTION: Visvesvaraya Technological University
+* UG_LOCATION: Karnataka
+* UG_COUNTRY: India
+* UG_EVIDENCE: Visvesvaraya Technological University is a well-known public state university located in India.
+
+STEP 4 — IDENTIFY POSTGRADUATE EDUCATION
+* PG_DEGREE: Master of Science - MS, Computer Engineering (Computer Systems)
+* PG_INSTITUTION: Arizona State University
+* UG_LOCATION: Tempe, Arizona
+* PG_COUNTRY: USA (Outside India)
+* PG_EVIDENCE: Arizona State University is located in the United States.
+* PG_START_YEAR: Unknown
+* PG_END_YEAR: Unknown
+
+STEP 5 — DISTINGUISH THE PERSON'S EDUCATION FROM OTHER UNIVERSITIES
+The education entries clearly belong to the profile owner.
+
+STEP 6 — DETERMINE THE FINAL RESULT
+The profile owner has an undergraduate degree from India and a postgraduate degree from outside India. However, there are no dates provided for the postgraduate degree in the profile text. Because the PG years/dates are completely unknown and we cannot verify if the program overlaps with the 2024-present period, the profile must be rejected according to the rules.
+
+DECISION: REJECT
+
+
+================================================================================
+PROFILE 4
+URL: https://www.linkedin.com/in/nikhileshgunnam/
+================================================================================
+
+**STEP 1 — IDENTIFY THE PROFILE OWNER**
+The profile owner is Nikhilesh Gunnam.
+
+**STEP 2 — FIND THE PERSON'S EDUCATION**
+The profile lists two degrees:
+- Master of Science - MS from Syracuse University College of Engineering and Computer Science
+- Bachelor of Technology - BTech from Vellore Institute of Technology
+
+**STEP 3 — IDENTIFY UNDERGRADUATE EDUCATION**
+- **UG_DEGREE**: Bachelor of Technology - BTech, Computer Science
+- **UG_INSTITUTION**: Vellore Institute of Technology
+- **UG_LOCATION**: Vellore, Tamil Nadu, India
+- **UG_COUNTRY**: India
+- **UG_EVIDENCE**: Vellore Institute of Technology is a recognized university located in India.
+
+**STEP 4 — IDENTIFY POSTGRADUATE EDUCATION**
+- **PG_DEGREE**: Master of Science - MS
+- **PG_INSTITUTION**: Syracuse University College of Engineering and Computer Science
+- **PG_LOCATION**: Syracuse, New York
+- **PG_COUNTRY**: USA (Outside India)
+- **PG_EVIDENCE**: Syracuse University is a well-known institution located in the United States.
+- **PG_START_YEAR**: 2023 (September)
+- **PG_END_YEAR**: 2025 (May)
+
+**STEP 5 — DISTINGUISH THE PERSON'S EDUCATION FROM OTHER UNIVERSITIES**
+No other educational institutions are mentioned in the profile text.
+
+**STEP 6 — DETERMINE THE FINAL RESULT**
+- UG is from India (Vellore Institute of Technology).
+- PG is from outside India (Syracuse University, USA).
+- The PG program duration (Sep 2023 – May 2025) overlaps with the 2024 to present period.
+
+All criteria are satisfied.
+
+DECISION: KEEP
+
+
+================================================================================
+PROFILE 1
+URL: https://www.linkedin.com/in/manvi-mishra-3b6326343/
+================================================================================
+
+STEP 1 — IDENTIFY THE PROFILE OWNER
+Name: Manvi Mishra
+
+STEP 2 — FIND THE PERSON'S EDUCATION
+- Banasthali Vidyapith, Bachelor of Technology - BTech, Computer Science (2024 – 2028)
+- Little Flower School, Gorakhpur, HighSchool
+
+STEP 3 — IDENTIFY UNDERGRADUATE EDUCATION
+- UG_DEGREE: Bachelor of Technology - BTech, Computer Science
+- UG_INSTITUTION: Banasthali Vidyapith
+- UG_LOCATION: Rajasthan
+- UG_COUNTRY: India
+- UG_EVIDENCE: Listed under the Education section of the profile.
+
+STEP 4 — IDENTIFY POSTGRADUATE EDUCATION
+- PG_DEGREE: Not Found
+- PG_INSTITUTION: Not Found
+- PG_LOCATION: Not Found
+- PG_COUNTRY: Not Found
+- PG_START_YEAR: Not Found
+- PG_END_YEAR: Not Found
+- PG_EVIDENCE: No postgraduate education is mentioned in the profile.
+
+STEP 5 — DISTINGUISH THE PERSON'S EDUCATION FROM OTHER UNIVERSITIES
+No other universities are mentioned in the profile.
+
+STEP 6 — DETERMINE THE FINAL RESULT
+The profile owner has an undergraduate education from India but does not have any postgraduate education listed in the profile.
+
+DECISION: REJECT
+
+
+================================================================================
+PROFILE 2
+URL: https://www.linkedin.com/in/ritesh-pandey-aa7a82129/
+================================================================================
+
+==================================================
+STEP 1 — IDENTIFY THE PROFILE OWNER
+===================================
+Profile Owner: Ritesh Pandey
+
+==================================================
+STEP 2 — FIND THE PERSON'S EDUCATION
+====================================
+The profile contains the following education details:
+- University of Mumbai: Bachelor of Science - BS, Information Technology (Jun 2009 – May 2012)
+- Welingkar Institute of Management: Postgraduate Degree, Marketing/Marketing Management, General (Jul 2015 – May 2017)
+
+==================================================
+STEP 3 — IDENTIFY UNDERGRADUATE EDUCATION
+=========================================
+UG_DEGREE: Bachelor of Science - BS, Information Technology
+UG_INSTITUTION: University of Mumbai
+UG_LOCATION: Mumbai
+UG_COUNTRY: India
+UG_EVIDENCE: "University of Mumbai Bachelor of Science - BS, Information Technology Jun 2009 – May 2012"
+
+==================================================
+STEP 4 — IDENTIFY POSTGRADUATE EDUCATION
+========================================
+PG_DEGREE: Postgraduate Degree, Marketing/Marketing Management, General
+PG_INSTITUTION: Welingkar Institute of Management
+PG_LOCATION: Mumbai/Bengaluru
+PG_COUNTRY: India
+PG_EVIDENCE: "Welingkar Institute of Management Postgraduate Degree, Marketing/Marketing Management, General Jul 2015 – May 2017"
+PG_START_YEAR: 2015
+PG_END_YEAR: 2017
+
+The postgraduate institution (Welingkar Institute of Management) is located in India, not outside India. Furthermore, the postgraduate education occurred from 2015 to 2017, which does not overlap with the required 2024-present period.
+
+==================================================
+STEP 5 — IMPORTANT: DISTINGUISH THE PERSON'S EDUCATION FROM OTHER UNIVERSITIES
+==============================================================================
+No other universities are mentioned in the profile text.
+
+==================================================
+STEP 6 — DETERMINE THE FINAL RESULT
+===================================
+The candidate's postgraduate education is from India (not outside India) and does not overlap with the 2024-present period. Thus, the profile does not match the target criteria.
+
+DECISION: REJECT
+
+
+================================================================================
+PROFILE 3
+URL: https://www.linkedin.com/in/anushwar/
+================================================================================
+
+FILTER ERROR
+
+
+
+================================================================================
+PROFILE 4
+URL: https://www.linkedin.com/in/nikhileshgunnam/
+================================================================================
+
+FILTER ERROR
+
+
+
+================================================================================
+PROFILE 1
+URL: https://www.linkedin.com/in/manvi-mishra-3b6326343/
+================================================================================
+
+STEP 1 — IDENTIFY THE PROFILE OWNER
+The profile owner is Manvi Mishra.
+
+STEP 2 — FIND THE PERSON'S EDUCATION
+* BTech in Computer Science from Banasthali Vidyapith (2024 – 2028)
+* High School from Little Flower School, Gorakhpur
+
+STEP 3 — IDENTIFY UNDERGRADUATE EDUCATION
+* UG_DEGREE: Bachelor of Technology - BTech, Computer Science
+* UG_INSTITUTION: Banasthali Vidyapith
+* UG_LOCATION: Rajasthan
+* UG_COUNTRY: India
+* UG_EVIDENCE: Listed in the Education section for the years 2024 – 2028. Banasthali Vidyapith is a well-known university in India.
+
+STEP 4 — IDENTIFY POSTGRADUATE EDUCATION
+* PG_DEGREE: Not Found
+* PG_INSTITUTION: Not Found
+* PG_LOCATION: Not Found
+* PG_COUNTRY: Not Found
+* PG_EVIDENCE: There is no postgraduate degree listed in the profile.
+* PG_START_YEAR: Unknown
+* PG_END_YEAR: Unknown
+
+STEP 5 — DISTINGUISH THE PERSON'S EDUCATION FROM OTHER UNIVERSITIES
+No other universities are mentioned.
+
+STEP 6 — DETERMINE THE FINAL RESULT
+The profile owner has an undergraduate degree from India but does not have a postgraduate degree. Thus, the target profile criteria are not met.
+
+DECISION: REJECT
+
+
+================================================================================
+PROFILE 2
+URL: https://www.linkedin.com/in/ritesh-pandey-aa7a82129/
+================================================================================
+
+STEP 1 — IDENTIFY THE PROFILE OWNER
+The profile owner is Ritesh Pandey.
+
+STEP 2 — FIND THE PERSON'S EDUCATION
+- University of Mumbai: Bachelor of Science - BS, Information Technology (Jun 2009 – May 2012)
+- Welingkar Institute of Management: Postgraduate Degree, Marketing/Marketing Management, General (Jul 2015 – May 2017)
+
+STEP 3 — IDENTIFY UNDERGRADUATE EDUCATION
+- UG_DEGREE: Bachelor of Science - BS, Information Technology
+- UG_INSTITUTION: University of Mumbai
+- UG_LOCATION: Mumbai, Maharashtra
+- UG_COUNTRY: India
+- UG_EVIDENCE: University of Mumbai is a prominent public university located in Mumbai, India.
+- UG in India: Yes
+
+STEP 4 — IDENTIFY POSTGRADUATE EDUCATION
+- PG_DEGREE: Postgraduate Degree, Marketing/Marketing Management, General
+- PG_INSTITUTION: Welingkar Institute of Management
+- PG_LOCATION: Mumbai/Bengaluru, India
+- PG_COUNTRY: India
+- PG_START_YEAR: 2015
+- PG_END_YEAR: 2017
+- PG outside India: No (Welingkar Institute of Management is located in India)
+
+STEP 5 — DISTINGUISH THE PERSON'S EDUCATION FROM OTHER UNIVERSITIES
+No other universities are mentioned in the profile.
+
+STEP 6 — DETERMINE THE FINAL RESULT
+The undergraduate education is in India, but the postgraduate education is also in India (Welingkar Institute of Management) and completed in 2017, which does not overlap with the required 2024-present period.
+
+DECISION: REJECT
+
+
+================================================================================
+PROFILE 3
+URL: https://www.linkedin.com/in/anushwar/
+================================================================================
+
+STEP 1 — IDENTIFY THE PROFILE OWNER
+===================================
+Profile Owner Name: Unknown (The raw text contains a timeout error and no profile details are available).
+
+STEP 2 — FIND THE PERSON'S EDUCATION
+====================================
+No education information is present in the provided text.
+
+STEP 3 — IDENTIFY UNDERGRADUATE EDUCATION
+=========================================
+UG_DEGREE: Not Found
+UG_INSTITUTION: Not Found
+UG_LOCATION: Not Found
+UG_COUNTRY: Not Found
+UG_EVIDENCE: None
+
+STEP 4 — IDENTIFY POSTGRADUATE EDUCATION
+========================================
+PG_DEGREE: Not Found
+PG_INSTITUTION: Not Found
+PG_LOCATION: Not Found
+PG_COUNTRY: Not Found
+PG_EVIDENCE: None
+PG_START_YEAR: Unknown
+PG_END_YEAR: Unknown
+
+STEP 5 — DISTINGUISH THE PERSON'S EDUCATION FROM OTHER UNIVERSITIES
+==============================================================================
+No universities or education details are mentioned in the provided raw text.
+
+STEP 6 — DETERMINE THE FINAL RESULT
+===================================
+The raw profile text only contains a "TimeoutError" and does not contain any education history for the profile owner. Therefore, the conditions for undergraduate education in India and postgraduate education outside India (overlapping with 2024–present) cannot be met.
+
+DECISION: REJECT
+
+
+================================================================================
+PROFILE 4
+URL: https://www.linkedin.com/in/nikhileshgunnam/
+================================================================================
+
+STEP 1 — IDENTIFY THE PROFILE OWNER
+The profile owner is Nikhilesh Gunnam.
+
+STEP 2 — FIND THE PERSON'S EDUCATION
+The profile lists the following education:
+- Master of Science (MS) from Syracuse University College of Engineering and Computer Science (Sep 2023 – May 2025)
+- Bachelor of Technology (BTech) in Computer Science from Vellore Institute of Technology (2019 – 2023)
+
+STEP 3 — IDENTIFY UNDERGRADUATE EDUCATION
+- UG_DEGREE: Bachelor of Technology - BTech, Computer Science
+- UG_INSTITUTION: Vellore Institute of Technology
+- UG_LOCATION: Vellore, Tamil Nadu
+- UG_COUNTRY: India
+- UG_EVIDENCE: Vellore Institute of Technology is a recognized university located in India.
+- UG in India: Yes
+
+STEP 4 — IDENTIFY POSTGRADUATE EDUCATION
+- PG_DEGREE: Master of Science - MS
+- PG_INSTITUTION: Syracuse University College of Engineering and Computer Science
+- PG_LOCATION: Syracuse, New York
+- PG_COUNTRY: United States
+- PG_EVIDENCE: Syracuse University is a recognized university located in the United States.
+- PG outside India: Yes
+- PG_START_YEAR: 2023
+- PG_END_YEAR: 2025
+
+STEP 5 — DISTINGUISH THE PERSON'S EDUCATION FROM OTHER UNIVERSITIES
+The listed institutions belong clearly to the profile owner.
+
+STEP 6 — DETERMINE THE FINAL RESULT
+The profile owner's undergraduate education is in India, and their postgraduate education is outside India. The postgraduate program was active from September 2023 to May 2025, which overlaps with the 2024–present period. Therefore, the profile matches all criteria.
+
+DECISION: KEEP
+
+
+================================================================================
+PROFILE 1
+URL: https://www.linkedin.com/in/manvi-mishra-3b6326343/
+================================================================================
+
+STEP 1 — IDENTIFY THE PROFILE OWNER
+The profile owner is Manvi Mishra.
+
+STEP 2 — FIND THE PERSON'S EDUCATION
+- Bachelor of Technology (BTech) in Computer Science from Banasthali Vidyapith (2024 - 2028).
+- High School from Little Flower School, Gorakhpur.
+
+STEP 3 — IDENTIFY UNDERGRADUATE EDUCATION
+- UG_DEGREE: Bachelor of Technology - BTech, Computer Science
+- UG_INSTITUTION: Banasthali Vidyapith
+- UG_LOCATION: Rajasthan, India
+- UG_COUNTRY: India
+- UG_EVIDENCE: Explicitly listed under the Education section of the profile.
+
+STEP 4 — IDENTIFY POSTGRADUATE EDUCATION
+- PG_DEGREE: Not Found
+- PG_INSTITUTION: Not Found
+- PG_LOCATION: Not Found
+- PG_COUNTRY: Not Found
+- PG_EVIDENCE: No postgraduate degree is present on the profile.
+- PG_START_YEAR: Unknown
+- PG_END_YEAR: Unknown
+
+STEP 5 — DISTINGUISH THE PERSON'S EDUCATION FROM OTHER UNIVERSITIES
+No other universities are mentioned.
+
+STEP 6 — DETERMINE THE FINAL RESULT
+The undergraduate education is from India, but there is no postgraduate education found on the profile.
+
+DECISION: REJECT
+
+
+================================================================================
+PROFILE 2
+URL: https://www.linkedin.com/in/ritesh-pandey-aa7a82129/
+================================================================================
+
+DECISION: REJECT
+
+
+================================================================================
+PROFILE 3
+URL: https://www.linkedin.com/in/anushwar/
+================================================================================
+
+STEP 1 — IDENTIFY THE PROFILE OWNER
+Name: Anushwar (inferred from URL)
+
+STEP 2 — FIND THE PERSON'S EDUCATION
+- Bachelor of Engineering (BE) in Computer Science from Visvesvaraya Technological University.
+- Master of Science (MS) in Computer Engineering from Arizona State University.
+
+STEP 3 — IDENTIFY UNDERGRADUATE EDUCATION
+- UG_DEGREE: Bachelor of Engineering - BE, Computer Science
+- UG_INSTITUTION: Visvesvaraya Technological University
+- UG_LOCATION: Karnataka, India
+- UG_COUNTRY: India
+- UG_EVIDENCE: Visvesvaraya Technological University is a prominent state university located in Karnataka, India.
+
+STEP 4 — IDENTIFY POSTGRADUATE EDUCATION
+- PG_DEGREE: Master of Science - MS, Computer Engineering (Computer Systems)
+- PG_INSTITUTION: Arizona State University
+- PG_LOCATION: Tempe, Arizona
+- PG_COUNTRY: USA
+- PG_START_YEAR: Unknown
+- PG_END_YEAR: Unknown
+- PG_EVIDENCE: The profile lists "Arizona State University Master of Science - MS, Computer Engineering (Computer Systems)" but does not specify any dates of attendance or graduation.
+
+STEP 5 — DISTINGUISH THE PERSON'S EDUCATION FROM OTHER UNIVERSITIES
+The listed universities clearly belong to the profile owner.
+
+STEP 6 — DETERMINE THE FINAL RESULT
+The undergraduate education is from India and the postgraduate education is from outside India. However, the dates/years of the postgraduate program are completely missing from the raw profile text. Because it is impossible to confirm if the PG education overlaps with the 2024-present period, the profile must be rejected.
+
+DECISION: REJECT
+
+
+================================================================================
+PROFILE 4
+URL: https://www.linkedin.com/in/nikhileshgunnam/
+================================================================================
+
+STEP 1 — IDENTIFY THE PROFILE OWNER
+The profile contains no usable content due to a loading timeout error. The profile owner's name is likely Nikhilesh Gunnam based on the URL, but no profile text is available.
+
+STEP 2 — FIND THE PERSON'S EDUCATION
+No education information is available in the provided text.
+
+STEP 3 — IDENTIFY UNDERGRADUATE EDUCATION
+UG_DEGREE: Not Found
+UG_INSTITUTION: Not Found
+UG_LOCATION: Not Found
+UG_COUNTRY: Not Found
+UG_EVIDENCE: None
+
+STEP 4 — IDENTIFY POSTGRADUATE EDUCATION
+PG_DEGREE: Not Found
+PG_INSTITUTION: Not Found
+PG_LOCATION: Not Found
+PG_COUNTRY: Not Found
+PG_EVIDENCE: None
+PG_START_YEAR: Unknown
+PG_END_YEAR: Unknown
+
+STEP 5 — DISTINGUISH THE PERSON'S EDUCATION FROM OTHER UNIVERSITIES
+No universities are mentioned in the text.
+
+STEP 6 — DETERMINE THE FINAL RESULT
+The profile could not be analyzed because the raw text only contains a timeout error message. No undergraduate or postgraduate education details are present.
+
+DECISION: REJECT
+
+
+================================================================================
+PROFILE 1
+URL: https://www.linkedin.com/in/manvi-mishra-3b6326343/
+================================================================================
+
+STEP 1 — IDENTIFY THE PROFILE OWNER
+The profile owner is Manvi Mishra.
+
+STEP 2 — FIND THE PERSON'S EDUCATION
+* BTech in Computer Science from Banasthali Vidyapith (2024 – 2028)
+* High School from Little Flower School, Gorakhpur
+
+STEP 3 — IDENTIFY UNDERGRADUATE EDUCATION
+* UG_DEGREE: Bachelor of Technology - BTech, Computer Science
+* UG_INSTITUTION: Banasthali Vidyapith
+* UG_LOCATION: Rajasthan, India
+* UG_COUNTRY: India
+* UG_EVIDENCE: Explicitly stated under Education section: "Banasthali Vidyapith, Bachelor of Technology - BTech, Computer Science, 2024 – 2028".
+
+STEP 4 — IDENTIFY POSTGRADUATE EDUCATION
+* PG_DEGREE: Not Found
+* PG_INSTITUTION: Not Found
+* PG_LOCATION: Not Found
+* PG_COUNTRY: Not Found
+* PG_EVIDENCE: No postgraduate education is listed in the profile.
+
+STEP 5 — DISTINGUISH THE PERSON'S EDUCATION FROM OTHER UNIVERSITIES
+No other universities are mentioned in the profile.
+
+STEP 6 — DETERMINE THE FINAL RESULT
+The undergraduate education is from India, but there is no postgraduate education found in the profile. Thus, the conditions are not satisfied.
+
+DECISION: REJECT
+
+
+================================================================================
+PROFILE 2
+URL: https://www.linkedin.com/in/ritesh-pandey-aa7a82129/
+================================================================================
+
+STEP 1 — IDENTIFY THE PROFILE OWNER
+Name: Ritesh Pandey
+
+STEP 2 — FIND THE PERSON'S EDUCATION
+- Bachelor of Science - BS in Information Technology from University of Mumbai (Jun 2009 – May 2012)
+- Postgraduate Degree in Marketing/Marketing Management from Welingkar Institute of Management (Jul 2015 – May 2017)
+
+STEP 3 — IDENTIFY UNDERGRADUATE EDUCATION
+UG_DEGREE: Bachelor of Science - BS, Information Technology
+UG_INSTITUTION: University of Mumbai
+UG_LOCATION: Mumbai
+UG_COUNTRY: India
+UG_EVIDENCE: "University of Mumbai, Bachelor of Science - BS, Information Technology, Jun 2009 – May 2012"
+UG is from India.
+
+STEP 4 — IDENTIFY POSTGRADUATE EDUCATION
+PG_DEGREE: Postgraduate Degree, Marketing/Marketing Management, General
+PG_INSTITUTION: Welingkar Institute of Management
+PG_LOCATION: Mumbai/Bengaluru
+PG_COUNTRY: India
+PG_EVIDENCE: "Welingkar Institute of Management, Postgraduate Degree, Marketing/Marketing Management, General, Jul 2015 – May 2017"
+PG_START_YEAR: 2015
+PG_END_YEAR: 2017
+PG is inside India.
+
+STEP 5 — DISTINGUISH THE PERSON'S EDUCATION FROM OTHER UNIVERSITIES
+No other universities mentioned.
+
+STEP 6 — DETERMINE THE FINAL RESULT
+The undergraduate education is in India, but the postgraduate education is also in India (Welingkar Institute of Management), not outside India. Additionally, the postgraduate program (2015 – 2017) does not overlap with the 2024–present period.
+
+DECISION: REJECT
+
+
+================================================================================
+PROFILE 3
+URL: https://www.linkedin.com/in/anushwar/
+================================================================================
+
+STEP 1 — IDENTIFY THE PROFILE OWNER
+The profile owner is Anushwar.
+
+STEP 2 — FIND THE PERSON'S EDUCATION
+The profile lists two educational qualifications:
+1. Master of Science (MS) in Computer Engineering from Arizona State University.
+2. Bachelor of Engineering (BE) in Computer Science from Visvesvaraya Technological University.
+
+STEP 3 — IDENTIFY UNDERGRADUATE EDUCATION
+* UG_DEGREE: Bachelor of Engineering - BE, Computer Science
+* UG_INSTITUTION: Visvesvaraya Technological University
+* UG_LOCATION: Karnataka, India
+* UG_COUNTRY: India
+* UG_EVIDENCE: The profile explicitly lists a BE degree from Visvesvaraya Technological University, which is a well-known public state university in Karnataka, India.
+
+STEP 4 — IDENTIFY POSTGRADUATE EDUCATION
+* PG_DEGREE: Master of Science - MS, Computer Engineering (Computer Systems)
+* PG_INSTITUTION: Arizona State University
+* PG_LOCATION: Tempe, Arizona
+* PG_COUNTRY: USA (Outside India)
+* PG_EVIDENCE: Listed under the education section of the profile.
+* PG_START_YEAR: Unknown
+* PG_END_YEAR: Unknown
+There are no dates provided for the postgraduate education in the raw profile text.
+
+STEP 5 — DISTINGUISH THE PERSON'S EDUCATION FROM OTHER UNIVERSITIES
+The institutions listed belong to the profile owner.
+
+STEP 6 — DETERMINE THE FINAL RESULT
+The profile owner's undergraduate education is from India and their postgraduate education is from outside India. However, there are no start or end years provided for the postgraduate degree. As the dates are unclear/unknown, it is impossible to determine whether the PG program overlaps with the required 2024-present period.
+
+According to the rules: UG India + PG Foreign + PG dates unknown/unclear = REJECT.
+
+DECISION: REJECT
+
+
+================================================================================
+PROFILE 4
+URL: https://www.linkedin.com/in/nikhileshgunnam/
+================================================================================
+
+STEP 1 — IDENTIFY THE PROFILE OWNER
+Name: Unknown (No profile data retrieved due to a TimeoutError)
+
+STEP 2 — FIND THE PERSON'S EDUCATION
+No education information could be retrieved because the raw text contains only a timeout error.
+
+STEP 3 — IDENTIFY UNDERGRADUATE EDUCATION
+UG_DEGREE: Not Found
+UG_INSTITUTION: Not Found
+UG_LOCATION: Not Found
+UG_COUNTRY: Not Found
+UG_EVIDENCE: None
+
+STEP 4 — IDENTIFY POSTGRADUATE EDUCATION
+PG_DEGREE: Not Found
+PG_INSTITUTION: Not Found
+PG_LOCATION: Not Found
+PG_COUNTRY: Not Found
+PG_EVIDENCE: None
+PG_START_YEAR: Unknown
+PG_END_YEAR: Unknown
+
+STEP 5 — DISTINGUISH THE PERSON'S EDUCATION FROM OTHER UNIVERSITIES
+No universities were mentioned.
+
+STEP 6 — DETERMINE THE FINAL RESULT
+The raw profile contains no educational history due to a TimeoutError. Therefore, the conditions for both undergraduate and postgraduate education are not met.
+
+DECISION: REJECT
+
+
+================================================================================
+PROFILE 1
+URL: https://www.linkedin.com/in/manvi-mishra-3b6326343/
+================================================================================
+
+FILTER ERROR
+
+
+
+================================================================================
+PROFILE 2
+URL: https://www.linkedin.com/in/ritesh-pandey-aa7a82129/
+================================================================================
+
+FILTER ERROR
+
+
+
+================================================================================
+PROFILE 3
+URL: https://www.linkedin.com/in/anushwar/
+================================================================================
+
+FILTER ERROR
+
+
+
+================================================================================
+PROFILE 4
+URL: https://www.linkedin.com/in/nikhileshgunnam/
+================================================================================
+
+FILTER ERROR
+
+
+
+================================================================================
+PROFILE 1
+URL: https://www.linkedin.com/in/manvi-mishra-3b6326343/
+================================================================================
+
+FILTER ERROR
+
+
+
+================================================================================
+PROFILE 2
+URL: https://www.linkedin.com/in/ritesh-pandey-aa7a82129/
+================================================================================
+
+FILTER ERROR
+
+
+
+================================================================================
+PROFILE 3
+URL: https://www.linkedin.com/in/anushwar/
+================================================================================
+
+FILTER ERROR
+
+
+
+================================================================================
+PROFILE 4
+URL: https://www.linkedin.com/in/nikhileshgunnam/
+================================================================================
+
+FILTER ERROR
+
+
+
+================================================================================
+PROFILE 1
+URL: https://www.linkedin.com/in/manvi-mishra-3b6326343/
+================================================================================
+
+FILTER ERROR
+
+
+
+================================================================================
+PROFILE 2
+URL: https://www.linkedin.com/in/ritesh-pandey-aa7a82129/
+================================================================================
+
+FILTER ERROR
+
+
+
+================================================================================
+PROFILE 3
+URL: https://www.linkedin.com/in/anushwar/
+================================================================================
+
+FILTER ERROR
+
+
+
+================================================================================
+PROFILE 1
+URL: https://www.linkedin.com/in/manvi-mishra-3b6326343/
+================================================================================
+
+FILTER ERROR
+
+
+
+================================================================================
+PROFILE 2
+URL: https://www.linkedin.com/in/ritesh-pandey-aa7a82129/
+================================================================================
+
+FILTER ERROR
+
+
+
+================================================================================
+PROFILE 3
+URL: https://www.linkedin.com/in/anushwar/
+================================================================================
+
+FILTER ERROR
+
+
